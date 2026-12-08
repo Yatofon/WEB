@@ -1,7 +1,0 @@
-fastapi
-uvicorn[standard]
-pytest
-httpx
-email-validator
-sqlalchemy
-pydantic-settings
